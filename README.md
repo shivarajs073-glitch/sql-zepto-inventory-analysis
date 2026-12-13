@@ -1,4 +1,3 @@
-# zepto-sql-inventory-analysis
 # Zepto Inventory Analysis Using SQL
 
 ## 🎯 Project Overview
@@ -7,8 +6,7 @@ This project explores an e-commerce inventory dataset to demonstrate how SQL sup
 
 ## Dataset
 
-**Source:** [Zepto Inventory Dataset on Kaggle](https://www.kaggle.com/datasets/palvinder2006/zepto-inventory-dataset/data?select=zepto_v2.csv)  
-**Dataset file:** `zepto_v2.csv`
+**Source:** [Zepto Inventory Dataset on Kaggle]
 
 ### 🔍 Key Columns
 
